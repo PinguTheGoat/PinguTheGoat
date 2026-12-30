@@ -5,8 +5,7 @@ I'm a Computer Science student in Calamba, Philippines. I build web apps, mobile
 <p>
   <a href="https://www.linkedin.com/in/catubao-lebron-g-056516334/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
   <a href="https://www.facebook.com/lebron.catubao"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook"></a>
-  <a href="https://chesswebsitemadebyleb.web.app"><img src="https://img.shields.io/badge/Play_Chess-B58B3B?style=for-the-badge&logo=lichess&logoColor=white" alt="Play Chess"></a>
-  <a href="https://psalm-23-5-coffee.vercel.app/"><img src="https://img.shields.io/badge/Caf%C3%A9_Site-1F4D3A?style=for-the-badge&logo=buymeacoffee&logoColor=white" alt="Café Site"></a>
+  <a href="https://www.instagram.com/_leb.ctb/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
 </p>
 
 ## 🚀 Featured work
@@ -28,14 +27,14 @@ I'm a Computer Science student in Calamba, Philippines. I build web apps, mobile
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://chesswebsitemadebyleb.web.app"><img src="./assets/chess.jpg" alt="The chess site: a board beside a list of computer opponents rated from 800 upwards"></a>
-      <h3><a href="https://github.com/PinguTheGoat/ChessWebsite">Chess</a></h3>
-      <p>My 11th grade final project, still growing. Play six Stockfish-powered opponents in 2D or 3D, then review your best and worst moves.</p>
-      <p><code>JavaScript</code> <code>Stockfish</code> <code>Firebase</code> · <a href="https://chesswebsitemadebyleb.web.app"><b>Play it</b></a></p>
+      <a href="https://comfort-co.vercel.app"><img src="./assets/comfortco.jpg" alt="ComfortCo homepage: a 3D moss green T-shirt in front of the word Moss"></a>
+      <h3><a href="https://comfort-co.vercel.app">ComfortCo</a></h3>
+      <p>A concept clothing store built around a 3D T-shirt that moves and changes colour as you scroll, with a full catalogue and shopping bag.</p>
+      <p><code>React</code> <code>TypeScript</code> <code>Three.js</code> · <a href="https://comfort-co.vercel.app"><b>Visit it</b></a></p>
     </td>
     <td width="50%" valign="top">
       <a href="https://psalm-23-5-coffee.vercel.app/"><img src="./assets/psalm-coffee.jpg" alt="Psalm 23:5 Coffee homepage: the headline My cup overflows beside three iced drinks"></a>
-      <h3><a href="https://github.com/PinguTheGoat/Psalm-23-5-Coffee">Psalm 23:5 Coffee</a></h3>
+      <h3><a href="https://psalm-23-5-coffee.vercel.app/">Psalm 23:5 Coffee</a></h3>
       <p>A website for a garden café in Calamba and Lipa, with the full menu, branch directions and scroll animation.</p>
       <p><code>React</code> <code>TypeScript</code> <code>GSAP</code> · <a href="https://psalm-23-5-coffee.vercel.app/"><b>Visit it</b></a></p>
     </td>
@@ -49,9 +48,8 @@ I'm a Computer Science student in Calamba, Philippines. I build web apps, mobile
 | [Daluyong](https://github.com/PinguTheGoat/Daluyong) | Sea level, storm surge and flood tracker for the Philippines | React, Express, MapLibre |
 | [KILN](https://github.com/PinguTheGoat/KILN) | Warehouse inventory and order management | React, Express, TypeScript monorepo |
 | [Cinetra](https://github.com/PinguTheGoat/Cinetra) | Finds anime, films and shows you can watch free and legally | Next.js, Tailwind CSS |
-| [ComfortCo](https://github.com/PinguTheGoat/ComfortCo) | Concept clothing store with a 3D shirt viewer | React, Three.js, TanStack |
 | [CompuMart](https://github.com/PinguTheGoat/CompuMart) | Online store with a companion mobile app | PHP, MySQL, Flutter |
-| [Student Enrollment](https://github.com/PinguTheGoat/Group1_Student_Enrollment_System_Laravel) | Enrollment API with admin and student roles | Laravel, JWT |
+| [Chess](https://github.com/PinguTheGoat/ChessWebsite) | Play six Stockfish-powered opponents in 2D or 3D, then review your moves. [Play it](https://chesswebsitemadebyleb.web.app) | JavaScript, Stockfish, Firebase |
 
 ## 🛠️ Languages and tools
 
@@ -63,6 +61,7 @@ I'm a Computer Science student in Calamba, Philippines. I build web apps, mobile
       <img src="./assets/icons/css.svg" width="44" height="44" alt="CSS" title="CSS">
       <img src="./assets/icons/javascript.svg" width="44" height="44" alt="JavaScript" title="JavaScript">
       <img src="./assets/icons/typescript.svg" width="44" height="44" alt="TypeScript" title="TypeScript">
+      <img src="./assets/icons/python.svg" width="44" height="44" alt="Python" title="Python">
       <img src="./assets/icons/php.svg" width="44" height="44" alt="PHP" title="PHP">
       <img src="./assets/icons/dart.svg" width="44" height="44" alt="Dart" title="Dart">
     </td>
@@ -80,21 +79,37 @@ I'm a Computer Science student in Calamba, Philippines. I build web apps, mobile
     </td>
   </tr>
   <tr>
-    <td><b>Mobile and games</b></td>
+    <td><b>Mobile</b></td>
     <td>
       <img src="./assets/icons/react.svg" width="44" height="44" alt="React Native" title="React Native">
       <img src="./assets/icons/flutter.svg" width="44" height="44" alt="Flutter" title="Flutter">
+    </td>
+  </tr>
+  <tr>
+    <td><b>Games</b></td>
+    <td>
       <img src="./assets/icons/godot.svg" width="44" height="44" alt="Godot" title="Godot">
     </td>
   </tr>
   <tr>
-    <td><b>Data and tools</b></td>
+    <td><b>Data visualization</b></td>
+    <td>
+      <img src="./assets/icons/matplotlib.svg" width="44" height="44" alt="Matplotlib" title="Matplotlib">
+    </td>
+  </tr>
+  <tr>
+    <td><b>Databases and backend</b></td>
     <td>
       <img src="./assets/icons/postgresql.svg" width="44" height="44" alt="PostgreSQL" title="PostgreSQL">
       <img src="./assets/icons/mysql.svg" width="44" height="44" alt="MySQL" title="MySQL">
       <img src="./assets/icons/mongodb.svg" width="44" height="44" alt="MongoDB" title="MongoDB">
       <img src="./assets/icons/supabase.svg" width="44" height="44" alt="Supabase" title="Supabase">
       <img src="./assets/icons/firebase.svg" width="44" height="44" alt="Firebase" title="Firebase">
+    </td>
+  </tr>
+  <tr>
+    <td><b>Tools</b></td>
+    <td>
       <img src="./assets/icons/git.svg" width="44" height="44" alt="Git" title="Git">
       <img src="./assets/icons/figma.svg" width="44" height="44" alt="Figma" title="Figma">
       <img src="./assets/icons/postman.svg" width="44" height="44" alt="Postman" title="Postman">
